@@ -97,5 +97,5 @@ wikipedia
 yt-search-python
 youtube_dl
 youtube-search
-yt-dlp
+yt-dlp[default]
 git+https://github.com/Repthon-Ar/catbox-uploader-plus.git
