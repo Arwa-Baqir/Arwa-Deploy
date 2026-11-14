@@ -14,7 +14,7 @@ cowpy
 cryptography
 cfscrape
 covid
-catbox-uploader
+catbox-uploader-plus
 DateTime
 emoji
 ffmpeg-python
